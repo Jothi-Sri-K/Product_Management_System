@@ -1,0 +1,192 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wooden Chair",
+      "price": 2999,
+      "desc": "Comfortable chair that suits perfectly for home and office.",
+      "stock": 6
+    },
+    {
+      "id": 2,
+      "name": "Sofa",
+      "price": 25999,
+      "desc": "Modern sofa designed for comfort and elegance.",
+      "stock": "20"
+    },
+    {
+      "id": 3,
+      "name": "Table",
+      "price": "10000",
+      "desc": "Compact wooden table perfect for small spaces, home décor.",
+      "stock": 7
+    },
+    {
+      "id": 4,
+      "name": "Door",
+      "price": 19999,
+      "desc": "Wooden door perfect for buildings",
+      "stock": 4
+    },
+    {
+      "id": 7,
+      "name": "Bookshelf",
+      "price": "6999",
+      "desc": "Spacious wooden bookshelf with five shelves for books and decor.",
+      "stock": "15"
+    },
+    {
+      "id": 8,
+      "name": "Coffee Table",
+      "price": "4499",
+      "desc": "Elegant coffee table with smooth finish, ideal for living rooms.",
+      "stock": "18"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "jothi",
+      "password": "jothi123",
+      "role": "customer"
+    },
+    {
+      "id": 2,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "username": "abc",
+      "password": "123456",
+      "role": "customer",
+      "id": 3
+    },
+    {
+      "username": "tharun",
+      "password": "123456",
+      "role": "customer",
+      "id": 4
+    },
+    {
+      "username": "cvxf",
+      "password": "gfvb",
+      "role": "customer",
+      "id": 5
+    },
+    {
+      "username": "gbh",
+      "password": "bhn",
+      "role": "customer",
+      "id": 6
+    },
+    {
+      "username": "jo",
+      "password": "bvf",
+      "role": "customer",
+      "id": 7
+    },
+    {
+      "username": "h",
+      "password": "nm",
+      "role": "customer",
+      "id": 8
+    },
+    {
+      "username": "f",
+      "password": "fd",
+      "role": "customer",
+      "id": 9
+    },
+    {
+      "username": "vc",
+      "password": "fd",
+      "role": "customer",
+      "id": 10
+    },
+    {
+      "username": "bv",
+      "password": "bv",
+      "role": "customer",
+      "id": 11
+    },
+    {
+      "username": "varun",
+      "password": "varunn",
+      "role": "customer",
+      "id": 12
+    },
+    {
+      "username": "jothisri",
+      "password": "jothisri123",
+      "role": "customer",
+      "id": 13
+    }
+  ],
+  "cart": [
+    {
+      "id": 1,
+      "userid": 2,
+      "items": [
+        {
+          "id": 2,
+          "name": "Sofa",
+          "price": 25999,
+          "desc": "Modern sofa designed for comfort and elegance.",
+          "stock": 5,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "userid": 1,
+      "items": [
+        {
+          "id": 3,
+          "name": "Table",
+          "price": 9999,
+          "desc": "Compact wooden table perfect for small spaces, home décor.",
+          "stock": 13,
+          "quantity": 3
+        },
+        {
+          "id": 4,
+          "name": "Door",
+          "price": 19999,
+          "desc": "Wooden door perfect for buildings",
+          "stock": 5,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "userid": 12,
+      "items": [
+        {
+          "id": 1,
+          "name": "Wooden Chair",
+          "price": 2999,
+          "desc": "Comfortable chair that suits perfectly for home and office.",
+          "stock": 5,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "userid": 13,
+      "items": [
+        {
+          "id": 3,
+          "name": "Table",
+          "price": "10000",
+          "desc": "Compact wooden table perfect for small spaces, home décor.",
+          "stock": 8,
+          "quantity": 3
+        }
+      ]
+    }
+  ]
+}
